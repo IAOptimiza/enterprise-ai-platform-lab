@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the inspection interval for the main turbine in Project Aurora?",
+    "expected_answer": "1,750 operating hours",
+    "expected_source": "engineering_policy.md"
+  },
+  {
+    "question": "What analysis must be performed after every inspection interval?",
+    "expected_answer": "vibration analysis",
+    "expected_source": "engineering_policy.md"
+  },
+  {
+    "question": "What thermal check is required during turbine maintenance?",
+    "expected_answer": "thermal inspection",
+    "expected_source": "engineering_policy.md"
+  },
+  {
+    "question": "What lubrication-related check is required?",
+    "expected_answer": "lubrication system inspection",
+    "expected_source": "engineering_policy.md"
+  },
+  {
+    "question": "What blade inspection is required?",
+    "expected_answer": "blade visual inspection",
+    "expected_source": "engineering_policy.md"
+  },
+  {
+    "question": "At what vibration level must restricted operation mode be used?",
+    "expected_answer": "7.2 mm/s RMS",
+    "expected_source": "engineering_policy.md"
+  },
+  {
+    "question": "What happens when vibration exceeds 7.2 mm/s RMS?",
+    "expected_answer": "restricted operation mode",
+    "expected_source": "engineering_policy.md"
+  },
+  {
+    "question": "Who is the maintenance coordinator for Project Aurora?",
+    "expected_answer": "Reliability Engineering Team",
+    "expected_source": "engineering_policy.md"
+  },
+  {
+    "question": "What is the document revision?",
+    "expected_answer": "EA-2026-04",
+    "expected_source": "engineering_policy.md"
+  },
+  {
+    "question": "What is the maximum operating temperature of Project Aurora?",
+    "expected_answer": "I don't know based on the available documents",
+    "expected_source": "engineering_policy.md"
+  }
+]
